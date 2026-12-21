@@ -86,7 +86,11 @@ git clone https://github.com/ndoci/dotfiles.git $HOME\dotfiles
 cmd /c mklink /J "%LOCALAPPDATA%\nvim" "%USERPROFILE%\dotfiles\windows\nvim"
 ```
 
-Restart WezTerm to pick up the new variable.
+Close every WezTerm window, then relaunch it. A new window in a running WezTerm
+keeps the old config.
+
+Shortcuts: Ctrl+Shift+B switches the background to a plain colour and back;
+right-click pastes.
 
 #### Claude Code usage bar (optional)
 
