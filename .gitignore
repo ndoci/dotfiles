@@ -1,0 +1,4 @@
+*.bak
+*.tmp*
+usage-cache
+*.lock
